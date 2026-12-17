@@ -1,6 +1,5 @@
 央视高清,#genre#
-CCTV-1 (1080p),http://69.30.245.50/live/cctv1.m3u8
-CCTV-1 (1080p),http://198.204.240.250:82/live/cctv1.m3u8
+CCTV-1,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 CCTV-4K (1080p),http://198.204.240.250:82/live/cctv4k.m3u8
 CCTV-5+ (1080p),https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 CCTV-6 (1080p),http://69.30.245.50/live/cctv6.m3u8
